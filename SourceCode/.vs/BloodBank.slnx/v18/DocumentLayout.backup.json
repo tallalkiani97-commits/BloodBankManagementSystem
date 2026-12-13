@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ALI\\source\\repos\\BloodBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\appointmentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\appointmentform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\bloodrequestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\bloodrequestform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\bloodrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\bloodrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\searchbloodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\searchbloodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\searchbloodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\searchbloodform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\searchbloodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\searchbloodform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\donorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\donorform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\donorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\donorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\bloodrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\bloodrequestform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\mainmenuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4A4A60C-A285-4839-9A25-659B2BE91CDF}|BloodBank\\BloodBank.csproj|C:\\Users\\ALI\\source\\repos\\BloodBank\\bloodbank\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4A4A60C-A285-4839-9A25-659B2BE91CDF}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\appointmentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4A4A60C-A285-4839-9A25-659B2BE91CDF}|BloodBank\\BloodBank.csproj|C:\\Users\\ALI\\source\\repos\\BloodBank\\bloodbank\\donorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A4A4A60C-A285-4839-9A25-659B2BE91CDF}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\donorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|c:\\users\\ali\\source\\repos\\bloodbank\\bloodbank\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ED15A36D-8DED-17A7-B0BC-D9CFD85EC3A1}|BloodBank\\BloodBank.csproj|solutionrelative:bloodbank\\dbhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BloodRequestForm.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\BloodRequestForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.cs",
+              "RelativeToolTip": "BloodBank\\BloodRequestForm.cs",
+              "ViewState": "AgIAAE4BAAAAAAAAAAAAAGIBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:12:12.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DonorForm.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\DonorForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.cs",
+              "RelativeToolTip": "BloodBank\\DonorForm.cs",
+              "ViewState": "AgIAADsBAAAAAAAAAAAuwE8BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:52:58.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BloodRequestForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.Designer.cs",
+              "RelativeDocumentMoniker": "BloodBank\\BloodRequestForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.Designer.cs",
+              "RelativeToolTip": "BloodBank\\BloodRequestForm.Designer.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAA+wAEBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:11:38.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppointmentForm.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\AppointmentForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.cs",
+              "RelativeToolTip": "BloodBank\\AppointmentForm.cs",
+              "ViewState": "AgIAAPUAAAAAAAAAAAAAAPsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:03:19.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppointmentForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.Designer.cs",
+              "RelativeDocumentMoniker": "BloodBank\\AppointmentForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.Designer.cs",
+              "RelativeToolTip": "BloodBank\\AppointmentForm.Designer.cs",
+              "ViewState": "AgIAALwAAAAAAAAAAAAAANAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:02:51.354Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SearchBloodForm.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\SearchBloodForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.cs",
+              "RelativeToolTip": "BloodBank\\SearchBloodForm.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAiwJEAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:13:54.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainMenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\MainMenuForm.cs",
+              "RelativeToolTip": "BloodBank\\MainMenuForm.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAA8wCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:21:39.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DonorForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.Designer.cs",
+              "RelativeDocumentMoniker": "BloodBank\\DonorForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.Designer.cs",
+              "RelativeToolTip": "BloodBank\\DonorForm.Designer.cs",
+              "ViewState": "AgIAACwBAAAAAAAAAAA9wDgBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:52:19.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SearchBloodForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\SearchBloodForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.cs [Design]",
+              "RelativeToolTip": "BloodBank\\SearchBloodForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:56:05.821Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SearchBloodForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.Designer.cs",
+              "RelativeDocumentMoniker": "BloodBank\\SearchBloodForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\SearchBloodForm.Designer.cs",
+              "RelativeToolTip": "BloodBank\\SearchBloodForm.Designer.cs",
+              "ViewState": "AgIAAK0AAAAAAAAAAAA9wLkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:13:45.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "BloodRequestForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\BloodRequestForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\BloodRequestForm.cs [Design]",
+              "RelativeToolTip": "BloodBank\\BloodRequestForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T13:51:54.716Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainMenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\MainMenuForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\MainMenuForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\MainMenuForm.cs [Design]",
+              "RelativeToolTip": "BloodBank\\MainMenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:01:21.615Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AppointmentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\AppointmentForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\AppointmentForm.cs [Design]",
+              "RelativeToolTip": "BloodBank\\AppointmentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T15:02:42.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DonorForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.cs",
+              "RelativeDocumentMoniker": "BloodBank\\DonorForm.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DonorForm.cs [Design]",
+              "RelativeToolTip": "BloodBank\\DonorForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:52:50.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DBHelper.cs",
+              "DocumentMoniker": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DBHelper.cs",
+              "RelativeDocumentMoniker": "BloodBank\\DBHelper.cs",
+              "ToolTip": "C:\\Users\\ALI\\source\\repos\\BloodBank\\BloodBank\\DBHelper.cs",
+              "RelativeToolTip": "BloodBank\\DBHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T14:16:32.283Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
